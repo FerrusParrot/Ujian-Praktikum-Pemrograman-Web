@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Sans serif';
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.App {
+  max-width: 1000px;
+  margin: 200px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #ff0000;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+}
+
+.form-input {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+input {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button[type="submit"] {
+  background: #28a745;
+  color: white;
+  grid-column: 1 / -1;
+  font-weight: bold;
+}
+
+button[type="submit"]:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+.tabel-siswa {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #dfdfdf;
+  color: rgb(19, 85, 207);
+  font-weight: bold;
+}
+
+tr:hover {
+  background: #f8f9fa;
+}
+
+.btn-edit {
+  background: #007bff;
+  color: white;
+  margin-right: 5px;
+  padding: 8px 12px;
+}
+
+.btn-edit:hover {
+  background: #0056b3;
+}
+
+.btn-hapus {
+  background: #dc3545;
+  color: white;
+  padding: 8px 12px;
+}
+
+.btn-hapus:hover {
+  background: #c82333;
+}
+
+.info {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
